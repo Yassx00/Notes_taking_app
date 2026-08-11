@@ -97,7 +97,7 @@ Project structure (typical)
 ```
 /src
   /components    # Reusable UI components
-  /pages         # Views / routes
+  /pages         # Views /routes
   /styles        # Global and component styles
   /utils         # Helper functions
   /services      # Data layer (local storage / sync)
