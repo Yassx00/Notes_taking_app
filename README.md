@@ -10,9 +10,9 @@ Live demo
 - If you have a deployed demo, add the link here.
 
 Screenshot
-- Add a screenshot or animated GIF to `docs/screenshot.png` and it will be displayed here:
 
-![App screenshot](./docs/screenshot.png)
+
+![App screenshot](src/assets/Screenshot.png)
 
 Table of contents
 - Features
